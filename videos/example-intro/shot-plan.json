@@ -1,0 +1,53 @@
+{
+  "category": "kinetic-type",
+  "duration_s": 10,
+  "fps": 30,
+  "canvas": { "w": 1920, "h": 1080, "aspect": "16:9" },
+  "style": "minimal, clean, quiet confidence — a calm editorial product intro that mirrors the plainness of example.com itself (no chrome, no noise, generous whitespace, a single deliberate motif)",
+  "palette": ["#ffffff", "#111111", "#1a73e8"],
+  "font": "Inter",
+  "beats": [0.5, 3, 6.5, 9],
+  "export": "mp4",
+
+  "asset_needs": [],
+
+  "block": null,
+  "customize": {},
+
+  "note": "Category switched from webpage to kinetic-type: real capture of https://example.com is blocked by this session's egress policy (proxy 403). Built asset-free from the page's known real content instead.",
+
+  "content": {
+    "scenes": [
+      {
+        "id": "hook",
+        "start": 0,
+        "end": 3,
+        "text": "Example Domain",
+        "emphasis_words": ["Example", "Domain"],
+        "emotion": "calm confidence",
+        "motion": "kinetic slam / word-by-word reveal",
+        "beats": [0.5]
+      },
+      {
+        "id": "mid",
+        "start": 3,
+        "end": 6.5,
+        "text": "This domain is for use in illustrative examples.",
+        "emphasis_words": ["illustrative", "examples"],
+        "emotion": "quiet, editorial",
+        "motion": "line wipe / soft rise",
+        "beats": [3]
+      },
+      {
+        "id": "outro",
+        "start": 6.5,
+        "end": 10,
+        "text": "example.com",
+        "emphasis_words": ["example.com"],
+        "emotion": "settled, confident close",
+        "motion": "hold + logo-style lockup, url stamp",
+        "beats": [6.5, 9]
+      }
+    ]
+  }
+}
