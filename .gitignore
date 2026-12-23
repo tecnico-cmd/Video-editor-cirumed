@@ -3,3 +3,6 @@ media/
 *.mov
 *.wav
 node_modules/
+dr-karl-reel/.hyperframes/
+dr-karl-reel/renders/
+dr-karl-reel/node_modules/

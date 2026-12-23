@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      body { font-family: "Inter", sans-serif; }
+      .shot { position: absolute; inset: 0; overflow: hidden; }
+      .shot video {
+        position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+        filter: contrast(1.08) saturate(1.12) brightness(1.04);
+      }
+      .cap-group {
+        position: absolute; left: 0; width: 100%; bottom: 672px;
+        display: flex; flex-direction: column; align-items: stretch; gap: 10px;
+        opacity: 0; visibility: hidden; padding: 0 150px;
+      }
+      .cap-es {
+        font-family: "Inter", sans-serif; font-weight: 800; font-size: 46px; line-height: 1.18;
+        color: #fff; text-align: center;
+        text-shadow: 0 2px 14px rgba(0,0,0,0.75), 0 0 8px rgba(0,0,0,0.85), 0 1px 0 rgba(0,0,0,0.9);
+        -webkit-text-stroke: 1px rgba(0,0,0,0.55);
+      }
+      .cap-en {
+        font-family: "Inter", sans-serif; font-weight: 600; font-size: 32px; line-height: 1.22;
+        color: #ffe3bd; text-align: center;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.8), 0 0 6px rgba(0,0,0,0.9);
+        -webkit-text-stroke: 0.6px rgba(0,0,0,0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="93.99" data-width="1080" data-height="1920">
+      <div class="shot" id="shot0-inner" style="z-index:1;">
+        <video id="shot0" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="0.000" data-duration="27.989"
+          data-media-start="0.000" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot1-inner" style="z-index:1;">
+        <video id="shot1" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="27.989" data-duration="6.290"
+          data-media-start="28.341" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot2-inner" style="z-index:1;">
+        <video id="shot2" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="34.279" data-duration="5.164"
+          data-media-start="35.170" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot3-inner" style="z-index:1;">
+        <video id="shot3" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="39.443" data-duration="14.502"
+          data-media-start="40.545" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot4-inner" style="z-index:1;">
+        <video id="shot4" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="53.945" data-duration="9.269"
+          data-media-start="55.301" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot5-inner" style="z-index:1;">
+        <video id="shot5" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="63.214" data-duration="5.081"
+          data-media-start="65.242" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot6-inner" style="z-index:1;">
+        <video id="shot6" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="68.295" data-duration="6.603"
+          data-media-start="70.444" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot7-inner" style="z-index:1;">
+        <video id="shot7" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="74.898" data-duration="12.553"
+          data-media-start="77.287" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot8-inner" style="z-index:1;">
+        <video id="shot8" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="87.450" data-duration="3.106"
+          data-media-start="90.139" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div class="shot" id="shot9-inner" style="z-index:1;">
+        <video id="shot9" class="clip" src="dr_karl_sdr.mp4" playsinline
+          data-start="90.556" data-duration="3.138"
+          data-media-start="93.362" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div data-track-kind="captions" style="position:absolute; inset:0; z-index:5;">
+        <div class="cap-group" id="cap0">
+          <div class="cap-es">Buenos días, soy el Dr. Karl</div>
+          <div class="cap-en">Good morning, I'm Dr. Karl,</div>
+        </div>
+        <div class="cap-group" id="cap1">
+          <div class="cap-es">un cirujano plástico de Bélgica</div>
+          <div class="cap-en">a plastic surgeon from Belgium</div>
+        </div>
+        <div class="cap-group" id="cap2">
+          <div class="cap-es">y España también.</div>
+          <div class="cap-en">and Spain too.</div>
+        </div>
+        <div class="cap-group" id="cap3">
+          <div class="cap-es">Trabajo aquí en la clínica</div>
+          <div class="cap-en">I work here at the clinic</div>
+        </div>
+        <div class="cap-group" id="cap4">
+          <div class="cap-es">Cirumed de Marbella.</div>
+          <div class="cap-en">Cirumed, in Marbella.</div>
+        </div>
+        <div class="cap-group" id="cap5">
+          <div class="cap-es">Mi especialización es la remodelación</div>
+          <div class="cap-en">My specialty is the remodeling</div>
+        </div>
+        <div class="cap-group" id="cap6">
+          <div class="cap-es">del cuerpo y pecho. Para mí</div>
+          <div class="cap-en">of the body and breast. For me,</div>
+        </div>
+        <div class="cap-group" id="cap7">
+          <div class="cap-es">creo que en 2027 no</div>
+          <div class="cap-en">I believe that in 2027 we can't</div>
+        </div>
+        <div class="cap-group" id="cap8">
+          <div class="cap-es">podemos realizar todas las</div>
+          <div class="cap-en">perform every type of</div>
+        </div>
+        <div class="cap-group" id="cap9">
+          <div class="cap-es">cirugías en un cuerpo, en</div>
+          <div class="cap-en">surgery on one body, in</div>
+        </div>
+        <div class="cap-group" id="cap10">
+          <div class="cap-es">la cirugía plástica.</div>
+          <div class="cap-en">plastic surgery.</div>
+        </div>
+        <div class="cap-group" id="cap11">
+          <div class="cap-es">Necesitamos una especialización, súper especialización si</div>
+          <div class="cap-en">We need specialization, super-specialization, if</div>
+        </div>
+        <div class="cap-group" id="cap12">
+          <div class="cap-es">queremos ofrecer una calidad superior a</div>
+          <div class="cap-en">we want to offer superior quality to</div>
+        </div>
+        <div class="cap-group" id="cap13">
+          <div class="cap-es">los pacientes. Por ejemplo, el mastopexia, para</div>
+          <div class="cap-en">our patients. For example, a mastopexy, for</div>
+        </div>
+        <div class="cap-group" id="cap14">
+          <div class="cap-es">mí es no un mastopexia normal,</div>
+          <div class="cap-en">me, is not a normal mastopexy,</div>
+        </div>
+        <div class="cap-group" id="cap15">
+          <div class="cap-es">es un mastopexia con sujetador</div>
+          <div class="cap-en">it's a mastopexy with an internal</div>
+        </div>
+        <div class="cap-group" id="cap16">
+          <div class="cap-es">interna, con lipofilling para hacer un pecho</div>
+          <div class="cap-en">bra, with lipofilling, to create a breast</div>
+        </div>
+        <div class="cap-group" id="cap17">
+          <div class="cap-es">más redondo, más natural y</div>
+          <div class="cap-en">that's rounder, more natural, and</div>
+        </div>
+        <div class="cap-group" id="cap18">
+          <div class="cap-es">con una estabilidad para 10, 15 años.</div>
+          <div class="cap-en">stable for 10 to 15 years.</div>
+        </div>
+        <div class="cap-group" id="cap19">
+          <div class="cap-es">Una aumentación mamaria, es una</div>
+          <div class="cap-en">A breast augmentation, it's not a</div>
+        </div>
+        <div class="cap-group" id="cap20">
+          <div class="cap-es">aumentación normal, es una aumentación</div>
+          <div class="cap-en">normal augmentation, it's an augmentation</div>
+        </div>
+        <div class="cap-group" id="cap21">
+          <div class="cap-es">con un implante más ligero,</div>
+          <div class="cap-en">with a lighter implant,</div>
+        </div>
+        <div class="cap-group" id="cap22">
+          <div class="cap-es">con lipofilling también. ¿Por qué?</div>
+          <div class="cap-en">with lipofilling too. Why?</div>
+        </div>
+        <div class="cap-group" id="cap23">
+          <div class="cap-es">Porque creo que el state</div>
+          <div class="cap-en">Because I believe state-</div>
+        </div>
+        <div class="cap-group" id="cap24">
+          <div class="cap-es">of the art cirugía plástica una seguridad</div>
+          <div class="cap-en">of-the-art plastic surgery needs patient</div>
+        </div>
+        <div class="cap-group" id="cap25">
+          <div class="cap-es">del paciente, pero también</div>
+          <div class="cap-en">safety, but also</div>
+        </div>
+        <div class="cap-group" id="cap26">
+          <div class="cap-es">resultados estables para 10, 15 años.</div>
+          <div class="cap-en">stable results for 10 to 15 years.</div>
+        </div>
+        <div class="cap-group" id="cap27">
+          <div class="cap-es">Pues para mí, mi subespecialización</div>
+          <div class="cap-en">So for me, my subspecialty</div>
+        </div>
+        <div class="cap-group" id="cap28">
+          <div class="cap-es">es la remodelación de las</div>
+          <div class="cap-en">is remodeling the</div>
+        </div>
+        <div class="cap-group" id="cap29">
+          <div class="cap-es">mamas y el cuerpo.</div>
+          <div class="cap-en">breasts and the body.</div>
+        </div>
+        <div class="cap-group" id="cap30">
+          <div class="cap-es">Podemos organizar una cita contigo</div>
+          <div class="cap-en">We can set up an appointment with you</div>
+        </div>
+        <div class="cap-group" id="cap31">
+          <div class="cap-es">si tú quieres en la</div>
+          <div class="cap-en">if you'd like, at the</div>
+        </div>
+        <div class="cap-group" id="cap32">
+          <div class="cap-es">clínica, estoy aquí una semana</div>
+          <div class="cap-en">clinic — I'm here one week</div>
+        </div>
+        <div class="cap-group" id="cap33">
+          <div class="cap-es">a la vez, entonces podemos</div>
+          <div class="cap-en">at a time, so we can</div>
+        </div>
+        <div class="cap-group" id="cap34">
+          <div class="cap-es">organizar todo si tú quieres</div>
+          <div class="cap-en">arrange everything if you want</div>
+        </div>
+        <div class="cap-group" id="cap35">
+          <div class="cap-es">un nuevo cuerpo para el nuevo año.</div>
+          <div class="cap-en">a new body for the new year.</div>
+        </div>
+      </div>
+
+      <!-- cut whooshes -->
+      <audio id="whoosh1" src="assets/sfx/whoosh-short.mp3" data-start="27.959" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh2" src="assets/sfx/whoosh-cinematic.mp3" data-start="34.249" data-duration="0.5" data-media-start="0.78" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh3" src="assets/sfx/whoosh.mp3" data-start="39.413" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh4" src="assets/sfx/whoosh-short.mp3" data-start="53.915" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh5" src="assets/sfx/whoosh-cinematic.mp3" data-start="63.184" data-duration="0.5" data-media-start="0.78" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh6" src="assets/sfx/whoosh.mp3" data-start="68.265" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh7" src="assets/sfx/whoosh-short.mp3" data-start="74.868" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh8" src="assets/sfx/whoosh-cinematic.mp3" data-start="87.420" data-duration="0.5" data-media-start="0.78" data-track-index="20" data-volume="0.55"></audio>
+      <audio id="whoosh9" src="assets/sfx/whoosh.mp3" data-start="90.526" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#shot0-inner", { scale: 1.0, xPercent: 0 }, { scale: 1.1, xPercent: -2, duration: 27.989, ease: "none" }, 0.000);
+      tl.fromTo("#shot1-inner", { scale: 1.12, xPercent: 2 }, { scale: 1.0, xPercent: 0, duration: 6.290, ease: "none" }, 27.989);
+      tl.fromTo("#shot1-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 27.989);
+      tl.fromTo("#shot2-inner", { scale: 1.0, xPercent: 0 }, { scale: 1.1, xPercent: -2, duration: 5.164, ease: "none" }, 34.279);
+      tl.fromTo("#shot2-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 34.279);
+      tl.fromTo("#shot3-inner", { scale: 1.12, xPercent: 2 }, { scale: 1.0, xPercent: 0, duration: 14.502, ease: "none" }, 39.443);
+      tl.fromTo("#shot3-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 39.443);
+      tl.fromTo("#shot4-inner", { scale: 1.0, xPercent: 0 }, { scale: 1.1, xPercent: -2, duration: 9.269, ease: "none" }, 53.945);
+      tl.fromTo("#shot4-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 53.945);
+      tl.fromTo("#shot5-inner", { scale: 1.12, xPercent: 2 }, { scale: 1.0, xPercent: 0, duration: 5.081, ease: "none" }, 63.214);
+      tl.fromTo("#shot5-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 63.214);
+      tl.fromTo("#shot6-inner", { scale: 1.0, xPercent: 0 }, { scale: 1.1, xPercent: -2, duration: 6.603, ease: "none" }, 68.295);
+      tl.fromTo("#shot6-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 68.295);
+      tl.fromTo("#shot7-inner", { scale: 1.12, xPercent: 2 }, { scale: 1.0, xPercent: 0, duration: 12.553, ease: "none" }, 74.898);
+      tl.fromTo("#shot7-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 74.898);
+      tl.fromTo("#shot8-inner", { scale: 1.0, xPercent: 0 }, { scale: 1.1, xPercent: -2, duration: 3.106, ease: "none" }, 87.450);
+      tl.fromTo("#shot8-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 87.450);
+      tl.fromTo("#shot9-inner", { scale: 1.12, xPercent: 2 }, { scale: 1.0, xPercent: 0, duration: 3.138, ease: "none" }, 90.556);
+      tl.fromTo("#shot9-inner", { scale: 1.22 }, { scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 90.556);
+
+      // captions
+      tl.set("#cap0", { visibility: "visible" }, 0.000);
+      tl.fromTo("#cap0", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 0.000);
+      tl.to("#cap0", { opacity: 0, duration: 0.12, ease: "power2.in" }, 2.280);
+      tl.set("#cap0", { opacity: 0, visibility: "hidden" }, 2.400);
+      tl.set("#cap1", { visibility: "visible" }, 3.350);
+      tl.fromTo("#cap1", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 3.350);
+      tl.to("#cap1", { opacity: 0, duration: 0.12, ease: "power2.in" }, 4.860);
+      tl.set("#cap1", { opacity: 0, visibility: "hidden" }, 4.980);
+      tl.set("#cap2", { visibility: "visible" }, 5.010);
+      tl.fromTo("#cap2", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 5.010);
+      tl.to("#cap2", { opacity: 0, duration: 0.12, ease: "power2.in" }, 7.150);
+      tl.set("#cap2", { opacity: 0, visibility: "hidden" }, 7.270);
+      tl.set("#cap3", { visibility: "visible" }, 7.300);
+      tl.fromTo("#cap3", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 7.300);
+      tl.to("#cap3", { opacity: 0, duration: 0.12, ease: "power2.in" }, 8.650);
+      tl.set("#cap3", { opacity: 0, visibility: "hidden" }, 8.770);
+      tl.set("#cap4", { visibility: "visible" }, 8.910);
+      tl.fromTo("#cap4", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 8.910);
+      tl.to("#cap4", { opacity: 0, duration: 0.12, ease: "power2.in" }, 10.270);
+      tl.set("#cap4", { opacity: 0, visibility: "hidden" }, 10.390);
+      tl.set("#cap5", { visibility: "visible" }, 10.460);
+      tl.fromTo("#cap5", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 10.460);
+      tl.to("#cap5", { opacity: 0, duration: 0.12, ease: "power2.in" }, 13.410);
+      tl.set("#cap5", { opacity: 0, visibility: "hidden" }, 13.530);
+      tl.set("#cap6", { visibility: "visible" }, 13.530);
+      tl.fromTo("#cap6", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 13.530);
+      tl.to("#cap6", { opacity: 0, duration: 0.12, ease: "power2.in" }, 15.790);
+      tl.set("#cap6", { opacity: 0, visibility: "hidden" }, 15.910);
+      tl.set("#cap7", { visibility: "visible" }, 16.300);
+      tl.fromTo("#cap7", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 16.300);
+      tl.to("#cap7", { opacity: 0, duration: 0.12, ease: "power2.in" }, 18.230);
+      tl.set("#cap7", { opacity: 0, visibility: "hidden" }, 18.350);
+      tl.set("#cap8", { visibility: "visible" }, 18.350);
+      tl.fromTo("#cap8", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 18.350);
+      tl.to("#cap8", { opacity: 0, duration: 0.12, ease: "power2.in" }, 20.670);
+      tl.set("#cap8", { opacity: 0, visibility: "hidden" }, 20.790);
+      tl.set("#cap9", { visibility: "visible" }, 21.030);
+      tl.fromTo("#cap9", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 21.030);
+      tl.to("#cap9", { opacity: 0, duration: 0.12, ease: "power2.in" }, 22.990);
+      tl.set("#cap9", { opacity: 0, visibility: "hidden" }, 23.110);
+      tl.set("#cap10", { visibility: "visible" }, 23.110);
+      tl.fromTo("#cap10", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 23.110);
+      tl.to("#cap10", { opacity: 0, duration: 0.12, ease: "power2.in" }, 24.450);
+      tl.set("#cap10", { opacity: 0, visibility: "hidden" }, 24.570);
+      tl.set("#cap11", { visibility: "visible" }, 24.640);
+      tl.fromTo("#cap11", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 24.640);
+      tl.to("#cap11", { opacity: 0, duration: 0.12, ease: "power2.in" }, 30.158);
+      tl.set("#cap11", { opacity: 0, visibility: "hidden" }, 30.278);
+      tl.set("#cap12", { visibility: "visible" }, 30.448);
+      tl.fromTo("#cap12", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 30.448);
+      tl.to("#cap12", { opacity: 0, duration: 0.12, ease: "power2.in" }, 33.598);
+      tl.set("#cap12", { opacity: 0, visibility: "hidden" }, 33.718);
+      tl.set("#cap13", { visibility: "visible" }, 33.918);
+      tl.fromTo("#cap13", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 33.918);
+      tl.to("#cap13", { opacity: 0, duration: 0.12, ease: "power2.in" }, 37.339);
+      tl.set("#cap13", { opacity: 0, visibility: "hidden" }, 37.459);
+      tl.set("#cap14", { visibility: "visible" }, 37.549);
+      tl.fromTo("#cap14", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 37.549);
+      tl.to("#cap14", { opacity: 0, duration: 0.12, ease: "power2.in" }, 39.323);
+      tl.set("#cap14", { opacity: 0, visibility: "hidden" }, 39.443);
+      tl.set("#cap15", { visibility: "visible" }, 39.738);
+      tl.fromTo("#cap15", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 39.738);
+      tl.to("#cap15", { opacity: 0, duration: 0.12, ease: "power2.in" }, 42.628);
+      tl.set("#cap15", { opacity: 0, visibility: "hidden" }, 42.748);
+      tl.set("#cap16", { visibility: "visible" }, 42.748);
+      tl.fromTo("#cap16", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 42.748);
+      tl.to("#cap16", { opacity: 0, duration: 0.12, ease: "power2.in" }, 47.468);
+      tl.set("#cap16", { opacity: 0, visibility: "hidden" }, 47.588);
+      tl.set("#cap17", { visibility: "visible" }, 47.758);
+      tl.fromTo("#cap17", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 47.758);
+      tl.to("#cap17", { opacity: 0, duration: 0.12, ease: "power2.in" }, 50.558);
+      tl.set("#cap17", { opacity: 0, visibility: "hidden" }, 50.678);
+      tl.set("#cap18", { visibility: "visible" }, 50.678);
+      tl.fromTo("#cap18", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 50.678);
+      tl.to("#cap18", { opacity: 0, duration: 0.12, ease: "power2.in" }, 53.825);
+      tl.set("#cap18", { opacity: 0, visibility: "hidden" }, 53.945);
+      tl.set("#cap19", { visibility: "visible" }, 54.344);
+      tl.fromTo("#cap19", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 54.344);
+      tl.to("#cap19", { opacity: 0, duration: 0.12, ease: "power2.in" }, 56.344);
+      tl.set("#cap19", { opacity: 0, visibility: "hidden" }, 56.464);
+      tl.set("#cap20", { visibility: "visible" }, 56.464);
+      tl.fromTo("#cap20", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 56.464);
+      tl.to("#cap20", { opacity: 0, duration: 0.12, ease: "power2.in" }, 59.044);
+      tl.set("#cap20", { opacity: 0, visibility: "hidden" }, 59.164);
+      tl.set("#cap21", { visibility: "visible" }, 59.194);
+      tl.fromTo("#cap21", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 59.194);
+      tl.to("#cap21", { opacity: 0, duration: 0.12, ease: "power2.in" }, 61.034);
+      tl.set("#cap21", { opacity: 0, visibility: "hidden" }, 61.154);
+      tl.set("#cap22", { visibility: "visible" }, 61.354);
+      tl.fromTo("#cap22", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 61.354);
+      tl.to("#cap22", { opacity: 0, duration: 0.12, ease: "power2.in" }, 64.292);
+      tl.set("#cap22", { opacity: 0, visibility: "hidden" }, 64.412);
+      tl.set("#cap23", { visibility: "visible" }, 64.412);
+      tl.fromTo("#cap23", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 64.412);
+      tl.to("#cap23", { opacity: 0, duration: 0.12, ease: "power2.in" }, 66.122);
+      tl.set("#cap23", { opacity: 0, visibility: "hidden" }, 66.242);
+      tl.set("#cap24", { visibility: "visible" }, 66.242);
+      tl.fromTo("#cap24", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 66.242);
+      tl.to("#cap24", { opacity: 0, duration: 0.12, ease: "power2.in" }, 69.681);
+      tl.set("#cap24", { opacity: 0, visibility: "hidden" }, 69.801);
+      tl.set("#cap25", { visibility: "visible" }, 70.041);
+      tl.fromTo("#cap25", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 70.041);
+      tl.to("#cap25", { opacity: 0, duration: 0.12, ease: "power2.in" }, 72.091);
+      tl.set("#cap25", { opacity: 0, visibility: "hidden" }, 72.211);
+      tl.set("#cap26", { visibility: "visible" }, 72.361);
+      tl.fromTo("#cap26", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 72.361);
+      tl.to("#cap26", { opacity: 0, duration: 0.12, ease: "power2.in" }, 75.451);
+      tl.set("#cap26", { opacity: 0, visibility: "hidden" }, 75.571);
+      tl.set("#cap27", { visibility: "visible" }, 75.591);
+      tl.fromTo("#cap27", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 75.591);
+      tl.to("#cap27", { opacity: 0, duration: 0.12, ease: "power2.in" }, 78.321);
+      tl.set("#cap27", { opacity: 0, visibility: "hidden" }, 78.441);
+      tl.set("#cap28", { visibility: "visible" }, 78.531);
+      tl.fromTo("#cap28", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 78.531);
+      tl.to("#cap28", { opacity: 0, duration: 0.12, ease: "power2.in" }, 80.381);
+      tl.set("#cap28", { opacity: 0, visibility: "hidden" }, 80.501);
+      tl.set("#cap29", { visibility: "visible" }, 80.511);
+      tl.fromTo("#cap29", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 80.511);
+      tl.to("#cap29", { opacity: 0, duration: 0.12, ease: "power2.in" }, 82.071);
+      tl.set("#cap29", { opacity: 0, visibility: "hidden" }, 82.191);
+      tl.set("#cap30", { visibility: "visible" }, 82.231);
+      tl.fromTo("#cap30", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 82.231);
+      tl.to("#cap30", { opacity: 0, duration: 0.12, ease: "power2.in" }, 84.021);
+      tl.set("#cap30", { opacity: 0, visibility: "hidden" }, 84.141);
+      tl.set("#cap31", { visibility: "visible" }, 84.141);
+      tl.fromTo("#cap31", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 84.141);
+      tl.to("#cap31", { opacity: 0, duration: 0.12, ease: "power2.in" }, 84.961);
+      tl.set("#cap31", { opacity: 0, visibility: "hidden" }, 85.081);
+      tl.set("#cap32", { visibility: "visible" }, 85.171);
+      tl.fromTo("#cap32", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 85.171);
+      tl.to("#cap32", { opacity: 0, duration: 0.12, ease: "power2.in" }, 86.731);
+      tl.set("#cap32", { opacity: 0, visibility: "hidden" }, 86.851);
+      tl.set("#cap33", { visibility: "visible" }, 86.871);
+      tl.fromTo("#cap33", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 86.871);
+      tl.to("#cap33", { opacity: 0, duration: 0.12, ease: "power2.in" }, 88.621);
+      tl.set("#cap33", { opacity: 0, visibility: "hidden" }, 88.741);
+      tl.set("#cap34", { visibility: "visible" }, 88.741);
+      tl.fromTo("#cap34", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 88.741);
+      tl.to("#cap34", { opacity: 0, duration: 0.12, ease: "power2.in" }, 90.436);
+      tl.set("#cap34", { opacity: 0, visibility: "hidden" }, 90.556);
+      tl.set("#cap35", { visibility: "visible" }, 90.814);
+      tl.fromTo("#cap35", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 90.814);
+      tl.to("#cap35", { opacity: 0, duration: 0.12, ease: "power2.in" }, 93.274);
+      tl.set("#cap35", { opacity: 0, visibility: "hidden" }, 93.394);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
