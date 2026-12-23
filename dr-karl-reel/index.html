@@ -30,6 +30,19 @@
         text-shadow: 0 2px 10px rgba(0,0,0,0.8), 0 0 6px rgba(0,0,0,0.9);
         -webkit-text-stroke: 0.6px rgba(0,0,0,0.5);
       }
+      .info-card {
+        position: absolute; top: 0; left: 0; width: 100%; height: 1050px; z-index: 3;
+        opacity: 0; visibility: hidden;
+        background: linear-gradient(150deg, #0d3b3c 0%, #13585a 55%, #1d7577 100%);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 26px; padding: 60px 90px 90px;
+      }
+      .info-icon { width: 160px; height: 160px; }
+      .info-title { font-family: "Inter", sans-serif; font-weight: 800; font-size: 68px; color: #fff; text-align: center; }
+      .info-bullets { display: flex; flex-direction: column; gap: 22px; width: 100%; }
+      .info-bullet { opacity: 0; display: flex; flex-direction: column; gap: 2px; align-items: center; }
+      .info-bullet-es { font-family: "Inter", sans-serif; font-weight: 700; font-size: 38px; color: #fff; text-align: center; }
+      .info-bullet-en { font-family: "Inter", sans-serif; font-weight: 500; font-size: 29px; color: #bdeceb; text-align: center; }
     </style>
   </head>
   <body>
@@ -231,6 +244,50 @@
         </div>
       </div>
 
+      <!-- procedure info cards -->
+      <div class="info-card" id="card-mastopexia">
+        <svg class="info-icon" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="44" stroke="#ffffff" stroke-width="4" opacity="0.35"/>
+          <path d="M50 70 V32 M34 46 L50 30 L66 46" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="info-title">Mastopexia</div>
+        <div class="info-bullets">
+          <div class="info-bullet" id="mb1">
+            <div class="info-bullet-es">Sujetador interno</div>
+            <div class="info-bullet-en">Internal support structure</div>
+          </div>
+          <div class="info-bullet" id="mb2">
+            <div class="info-bullet-es">+ Lipofilling</div>
+            <div class="info-bullet-en">Fat grafting for natural shape</div>
+          </div>
+          <div class="info-bullet" id="mb3">
+            <div class="info-bullet-es">Resultado estable 10–15 años</div>
+            <div class="info-bullet-en">Stable results for 10–15 years</div>
+          </div>
+        </div>
+      </div>
+      <div class="info-card" id="card-aumento">
+        <svg class="info-icon" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="28" stroke="#ffffff" stroke-width="4" opacity="0.35"/>
+          <path d="M50 50 L50 20 M50 50 L74 36 M50 50 L74 64 M50 50 L50 80 M50 50 L26 64 M50 50 L26 36" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <div class="info-title">Aumento mamario</div>
+        <div class="info-bullets">
+          <div class="info-bullet" id="ab1">
+            <div class="info-bullet-es">Implante más ligero</div>
+            <div class="info-bullet-en">Lighter-weight implant</div>
+          </div>
+          <div class="info-bullet" id="ab2">
+            <div class="info-bullet-es">+ Lipofilling</div>
+            <div class="info-bullet-en">Fat grafting for natural shape</div>
+          </div>
+          <div class="info-bullet" id="ab3">
+            <div class="info-bullet-es">Seguridad y resultados estables</div>
+            <div class="info-bullet-en">Patient safety, stable results</div>
+          </div>
+        </div>
+      </div>
+
       <!-- cut whooshes -->
       <audio id="whoosh1" src="assets/sfx/whoosh-short.mp3" data-start="27.959" data-duration="0.5" data-media-start="0.00" data-track-index="20" data-volume="0.55"></audio>
       <audio id="whoosh2" src="assets/sfx/whoosh-cinematic.mp3" data-start="34.249" data-duration="0.5" data-media-start="0.78" data-track-index="20" data-volume="0.55"></audio>
@@ -409,6 +466,23 @@
       tl.fromTo("#cap35", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power1.out" }, 90.814);
       tl.to("#cap35", { opacity: 0, duration: 0.12, ease: "power2.in" }, 93.274);
       tl.set("#cap35", { opacity: 0, visibility: "hidden" }, 93.394);
+
+      // procedure info cards
+      tl.set("#card-mastopexia", { visibility: "visible" }, 40.0);
+      tl.fromTo("#card-mastopexia", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 40.0);
+      tl.fromTo("#mb1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 40.15);
+      tl.fromTo("#mb2", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 41.1);
+      tl.fromTo("#mb3", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 42.1);
+      tl.to("#card-mastopexia", { opacity: 0, duration: 0.3 }, 44.5);
+      tl.set("#card-mastopexia", { opacity: 0, visibility: "hidden" }, 44.8);
+
+      tl.set("#card-aumento", { visibility: "visible" }, 59.6);
+      tl.fromTo("#card-aumento", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 59.6);
+      tl.fromTo("#ab1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 59.75);
+      tl.fromTo("#ab2", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 60.7);
+      tl.fromTo("#ab3", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 61.7);
+      tl.to("#card-aumento", { opacity: 0, duration: 0.3 }, 63.8);
+      tl.set("#card-aumento", { opacity: 0, visibility: "hidden" }, 64.1);
 
       window.__timelines["main"] = tl;
     </script>
