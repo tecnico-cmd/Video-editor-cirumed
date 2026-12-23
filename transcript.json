@@ -1,0 +1,1136 @@
+[
+  {
+    "text": "Buenos",
+    "start": 0,
+    "end": 0.55,
+    "id": "w0"
+  },
+  {
+    "text": "días,",
+    "start": 0.57,
+    "end": 1.14,
+    "id": "w1"
+  },
+  {
+    "text": "soy",
+    "start": 1.14,
+    "end": 1.42,
+    "id": "w2"
+  },
+  {
+    "text": "el",
+    "start": 1.42,
+    "end": 1.49,
+    "id": "w3"
+  },
+  {
+    "text": "Dr.",
+    "start": 1.61,
+    "end": 2.08,
+    "id": "w4"
+  },
+  {
+    "text": "Carl",
+    "start": 2.08,
+    "end": 2.4,
+    "id": "w5"
+  },
+  {
+    "text": "Wakehead,",
+    "start": 2.48,
+    "end": 3.35,
+    "id": "w6"
+  },
+  {
+    "text": "un",
+    "start": 3.35,
+    "end": 3.4,
+    "id": "w7"
+  },
+  {
+    "text": "cirujano",
+    "start": 3.48,
+    "end": 3.89,
+    "id": "w8"
+  },
+  {
+    "text": "plástico",
+    "start": 3.89,
+    "end": 4.36,
+    "id": "w9"
+  },
+  {
+    "text": "de",
+    "start": 4.36,
+    "end": 4.5,
+    "id": "w10"
+  },
+  {
+    "text": "Bélgica",
+    "start": 4.5,
+    "end": 4.98,
+    "id": "w11"
+  },
+  {
+    "text": "y",
+    "start": 5.01,
+    "end": 5.8,
+    "id": "w12"
+  },
+  {
+    "text": "España",
+    "start": 5.8,
+    "end": 6.6,
+    "id": "w13"
+  },
+  {
+    "text": "también.",
+    "start": 6.6,
+    "end": 7.27,
+    "id": "w14"
+  },
+  {
+    "text": "Trabajo",
+    "start": 7.3,
+    "end": 7.79,
+    "id": "w15"
+  },
+  {
+    "text": "aquí",
+    "start": 7.79,
+    "end": 8.09,
+    "id": "w16"
+  },
+  {
+    "text": "en",
+    "start": 8.09,
+    "end": 8.24,
+    "id": "w17"
+  },
+  {
+    "text": "la",
+    "start": 8.31,
+    "end": 8.39,
+    "id": "w18"
+  },
+  {
+    "text": "clínica",
+    "start": 8.39,
+    "end": 8.77,
+    "id": "w19"
+  },
+  {
+    "text": "Cirumet",
+    "start": 8.91,
+    "end": 9.42,
+    "id": "w20"
+  },
+  {
+    "text": "de",
+    "start": 9.42,
+    "end": 9.53,
+    "id": "w21"
+  },
+  {
+    "text": "Marbella.",
+    "start": 9.59,
+    "end": 10.39,
+    "id": "w22"
+  },
+  {
+    "text": "Mi",
+    "start": 10.46,
+    "end": 10.63,
+    "id": "w23"
+  },
+  {
+    "text": "especialización",
+    "start": 10.63,
+    "end": 11.93,
+    "id": "w24"
+  },
+  {
+    "text": "es",
+    "start": 12.05,
+    "end": 12.23,
+    "id": "w25"
+  },
+  {
+    "text": "el",
+    "start": 12.23,
+    "end": 12.42,
+    "id": "w26"
+  },
+  {
+    "text": "remodelación",
+    "start": 12.42,
+    "end": 13.53,
+    "id": "w27"
+  },
+  {
+    "text": "del",
+    "start": 13.53,
+    "end": 13.82,
+    "id": "w28"
+  },
+  {
+    "text": "cuerpo",
+    "start": 13.82,
+    "end": 14.38,
+    "id": "w29"
+  },
+  {
+    "text": "y",
+    "start": 14.38,
+    "end": 14.47,
+    "id": "w30"
+  },
+  {
+    "text": "pecho.",
+    "start": 14.47,
+    "end": 15.24,
+    "id": "w31"
+  },
+  {
+    "text": "Para",
+    "start": 15.3,
+    "end": 15.7,
+    "id": "w32"
+  },
+  {
+    "text": "mí",
+    "start": 15.7,
+    "end": 15.91,
+    "id": "w33"
+  },
+  {
+    "text": "creo",
+    "start": 16.3,
+    "end": 16.33,
+    "id": "w34"
+  },
+  {
+    "text": "que",
+    "start": 16.33,
+    "end": 16.65,
+    "id": "w35"
+  },
+  {
+    "text": "en",
+    "start": 16.65,
+    "end": 16.77,
+    "id": "w36"
+  },
+  {
+    "text": "2027",
+    "start": 16.86,
+    "end": 18.14,
+    "id": "w37"
+  },
+  {
+    "text": "no",
+    "start": 18.14,
+    "end": 18.35,
+    "id": "w38"
+  },
+  {
+    "text": "podemos",
+    "start": 18.35,
+    "end": 19.07,
+    "id": "w39"
+  },
+  {
+    "text": "realizar",
+    "start": 19.14,
+    "end": 19.95,
+    "id": "w40"
+  },
+  {
+    "text": "todas",
+    "start": 19.95,
+    "end": 20.48,
+    "id": "w41"
+  },
+  {
+    "text": "las",
+    "start": 20.48,
+    "end": 20.79,
+    "id": "w42"
+  },
+  {
+    "text": "cirugías",
+    "start": 21.03,
+    "end": 21.61,
+    "id": "w43"
+  },
+  {
+    "text": "en",
+    "start": 21.67,
+    "end": 21.86,
+    "id": "w44"
+  },
+  {
+    "text": "un",
+    "start": 21.86,
+    "end": 22.07,
+    "id": "w45"
+  },
+  {
+    "text": "cuerpo,",
+    "start": 22.07,
+    "end": 23,
+    "id": "w46"
+  },
+  {
+    "text": "en",
+    "start": 23,
+    "end": 23.11,
+    "id": "w47"
+  },
+  {
+    "text": "la",
+    "start": 23.11,
+    "end": 23.18,
+    "id": "w48"
+  },
+  {
+    "text": "cirugía",
+    "start": 23.23,
+    "end": 23.6,
+    "id": "w49"
+  },
+  {
+    "text": "plástica.",
+    "start": 23.64,
+    "end": 24.57,
+    "id": "w50"
+  },
+  {
+    "text": "Necesitamos",
+    "start": 24.64,
+    "end": 25.83,
+    "id": "w51"
+  },
+  {
+    "text": "una",
+    "start": 25.83,
+    "end": 26.11,
+    "id": "w52"
+  },
+  {
+    "text": "especialización,",
+    "start": 26.16,
+    "end": 28.04,
+    "id": "w53"
+  },
+  {
+    "text": "una",
+    "start": 28.1,
+    "end": 28.37,
+    "id": "w54"
+  },
+  {
+    "text": "súper",
+    "start": 28.37,
+    "end": 28.91,
+    "id": "w55"
+  },
+  {
+    "text": "especialización",
+    "start": 28.92,
+    "end": 30.58,
+    "id": "w56"
+  },
+  {
+    "text": "si",
+    "start": 30.58,
+    "end": 30.63,
+    "id": "w57"
+  },
+  {
+    "text": "queremos",
+    "start": 30.8,
+    "end": 31.69,
+    "id": "w58"
+  },
+  {
+    "text": "ofrecer",
+    "start": 31.69,
+    "end": 32.46,
+    "id": "w59"
+  },
+  {
+    "text": "una",
+    "start": 32.46,
+    "end": 32.84,
+    "id": "w60"
+  },
+  {
+    "text": "calidad",
+    "start": 32.86,
+    "end": 33.24,
+    "id": "w61"
+  },
+  {
+    "text": "superior",
+    "start": 33.24,
+    "end": 33.98,
+    "id": "w62"
+  },
+  {
+    "text": "a",
+    "start": 33.98,
+    "end": 34.07,
+    "id": "w63"
+  },
+  {
+    "text": "los",
+    "start": 34.27,
+    "end": 34.35,
+    "id": "w64"
+  },
+  {
+    "text": "pacientes.",
+    "start": 34.35,
+    "end": 35.45,
+    "id": "w65"
+  },
+  {
+    "text": "Por",
+    "start": 35.5,
+    "end": 35.77,
+    "id": "w66"
+  },
+  {
+    "text": "ejemplo,",
+    "start": 35.77,
+    "end": 36.64,
+    "id": "w67"
+  },
+  {
+    "text": "el",
+    "start": 36.64,
+    "end": 36.83,
+    "id": "w68"
+  },
+  {
+    "text": "mastupexia,",
+    "start": 36.83,
+    "end": 37.97,
+    "id": "w69"
+  },
+  {
+    "text": "para",
+    "start": 37.97,
+    "end": 38.35,
+    "id": "w70"
+  },
+  {
+    "text": "mí",
+    "start": 38.44,
+    "end": 38.55,
+    "id": "w71"
+  },
+  {
+    "text": "es",
+    "start": 38.55,
+    "end": 38.7,
+    "id": "w72"
+  },
+  {
+    "text": "no",
+    "start": 38.74,
+    "end": 38.92,
+    "id": "w73"
+  },
+  {
+    "text": "un",
+    "start": 38.96,
+    "end": 39.12,
+    "id": "w74"
+  },
+  {
+    "text": "mastupexia",
+    "start": 39.12,
+    "end": 40.05,
+    "id": "w75"
+  },
+  {
+    "text": "normal,",
+    "start": 40.08,
+    "end": 40.8,
+    "id": "w76"
+  },
+  {
+    "text": "es",
+    "start": 40.84,
+    "end": 41.04,
+    "id": "w77"
+  },
+  {
+    "text": "un",
+    "start": 41.04,
+    "end": 41.23,
+    "id": "w78"
+  },
+  {
+    "text": "mastupexia",
+    "start": 41.23,
+    "end": 42.1,
+    "id": "w79"
+  },
+  {
+    "text": "con",
+    "start": 42.18,
+    "end": 42.68,
+    "id": "w80"
+  },
+  {
+    "text": "sujetador",
+    "start": 42.68,
+    "end": 43.85,
+    "id": "w81"
+  },
+  {
+    "text": "interna,",
+    "start": 43.85,
+    "end": 45.02,
+    "id": "w82"
+  },
+  {
+    "text": "con",
+    "start": 45.02,
+    "end": 45.41,
+    "id": "w83"
+  },
+  {
+    "text": "lipofíling",
+    "start": 45.41,
+    "end": 46.71,
+    "id": "w84"
+  },
+  {
+    "text": "para",
+    "start": 46.71,
+    "end": 47.22,
+    "id": "w85"
+  },
+  {
+    "text": "hacer",
+    "start": 47.22,
+    "end": 47.88,
+    "id": "w86"
+  },
+  {
+    "text": "un",
+    "start": 47.88,
+    "end": 48.13,
+    "id": "w87"
+  },
+  {
+    "text": "pecho",
+    "start": 48.17,
+    "end": 48.69,
+    "id": "w88"
+  },
+  {
+    "text": "más",
+    "start": 48.86,
+    "end": 49.18,
+    "id": "w89"
+  },
+  {
+    "text": "redondo,",
+    "start": 49.18,
+    "end": 50.23,
+    "id": "w90"
+  },
+  {
+    "text": "más",
+    "start": 50.36,
+    "end": 50.74,
+    "id": "w91"
+  },
+  {
+    "text": "natural",
+    "start": 50.74,
+    "end": 51.65,
+    "id": "w92"
+  },
+  {
+    "text": "y",
+    "start": 51.65,
+    "end": 51.78,
+    "id": "w93"
+  },
+  {
+    "text": "con",
+    "start": 51.78,
+    "end": 52.12,
+    "id": "w94"
+  },
+  {
+    "text": "una",
+    "start": 52.26,
+    "end": 52.5,
+    "id": "w95"
+  },
+  {
+    "text": "estabilidad",
+    "start": 52.5,
+    "end": 53.46,
+    "id": "w96"
+  },
+  {
+    "text": "para",
+    "start": 53.46,
+    "end": 53.73,
+    "id": "w97"
+  },
+  {
+    "text": "10,",
+    "start": 53.85,
+    "end": 54.49,
+    "id": "w98"
+  },
+  {
+    "text": "15",
+    "start": 54.55,
+    "end": 55.02,
+    "id": "w99"
+  },
+  {
+    "text": "años.",
+    "start": 55.02,
+    "end": 55.64,
+    "id": "w100"
+  },
+  {
+    "text": "Una",
+    "start": 55.7,
+    "end": 55.91,
+    "id": "w101"
+  },
+  {
+    "text": "aumentación",
+    "start": 55.91,
+    "end": 56.77,
+    "id": "w102"
+  },
+  {
+    "text": "mamárea,",
+    "start": 56.77,
+    "end": 57.45,
+    "id": "w103"
+  },
+  {
+    "text": "es",
+    "start": 57.45,
+    "end": 57.6,
+    "id": "w104"
+  },
+  {
+    "text": "una",
+    "start": 57.6,
+    "end": 57.82,
+    "id": "w105"
+  },
+  {
+    "text": "aumentación",
+    "start": 57.82,
+    "end": 58.69,
+    "id": "w106"
+  },
+  {
+    "text": "normal,",
+    "start": 58.69,
+    "end": 59.27,
+    "id": "w107"
+  },
+  {
+    "text": "es",
+    "start": 59.31,
+    "end": 59.46,
+    "id": "w108"
+  },
+  {
+    "text": "una",
+    "start": 59.46,
+    "end": 59.69,
+    "id": "w109"
+  },
+  {
+    "text": "aumentación",
+    "start": 59.69,
+    "end": 60.52,
+    "id": "w110"
+  },
+  {
+    "text": "con",
+    "start": 60.55,
+    "end": 60.78,
+    "id": "w111"
+  },
+  {
+    "text": "un",
+    "start": 60.78,
+    "end": 60.88,
+    "id": "w112"
+  },
+  {
+    "text": "implante",
+    "start": 60.92,
+    "end": 61.68,
+    "id": "w113"
+  },
+  {
+    "text": "más",
+    "start": 61.7,
+    "end": 61.91,
+    "id": "w114"
+  },
+  {
+    "text": "lejero,",
+    "start": 61.91,
+    "end": 62.51,
+    "id": "w115"
+  },
+  {
+    "text": "con",
+    "start": 62.71,
+    "end": 62.74,
+    "id": "w116"
+  },
+  {
+    "text": "lipofíling",
+    "start": 62.74,
+    "end": 63.5,
+    "id": "w117"
+  },
+  {
+    "text": "también.¿Por",
+    "start": 63.5,
+    "end": 65.18,
+    "id": "w118"
+  },
+  {
+    "text": "qué?",
+    "start": 65.39,
+    "end": 66.44,
+    "id": "w119"
+  },
+  {
+    "text": "Porque",
+    "start": 66.44,
+    "end": 66.98,
+    "id": "w120"
+  },
+  {
+    "text": "creo",
+    "start": 66.98,
+    "end": 67.36,
+    "id": "w121"
+  },
+  {
+    "text": "que",
+    "start": 67.47,
+    "end": 67.63,
+    "id": "w122"
+  },
+  {
+    "text": "el",
+    "start": 67.63,
+    "end": 67.81,
+    "id": "w123"
+  },
+  {
+    "text": "state",
+    "start": 67.81,
+    "end": 68.27,
+    "id": "w124"
+  },
+  {
+    "text": "of",
+    "start": 68.27,
+    "end": 68.45,
+    "id": "w125"
+  },
+  {
+    "text": "the",
+    "start": 68.45,
+    "end": 68.69,
+    "id": "w126"
+  },
+  {
+    "text": "art",
+    "start": 68.75,
+    "end": 68.99,
+    "id": "w127"
+  },
+  {
+    "text": "cirugía",
+    "start": 68.99,
+    "end": 69.61,
+    "id": "w128"
+  },
+  {
+    "text": "plástica",
+    "start": 69.62,
+    "end": 70.34,
+    "id": "w129"
+  },
+  {
+    "text": "necesita",
+    "start": 70.34,
+    "end": 71.08,
+    "id": "w130"
+  },
+  {
+    "text": "una",
+    "start": 71.08,
+    "end": 71.35,
+    "id": "w131"
+  },
+  {
+    "text": "seguridad",
+    "start": 71.35,
+    "end": 71.95,
+    "id": "w132"
+  },
+  {
+    "text": "del",
+    "start": 72.19,
+    "end": 72.45,
+    "id": "w133"
+  },
+  {
+    "text": "paciente,",
+    "start": 72.45,
+    "end": 73.48,
+    "id": "w134"
+  },
+  {
+    "text": "pero",
+    "start": 73.5,
+    "end": 73.8,
+    "id": "w135"
+  },
+  {
+    "text": "también",
+    "start": 73.8,
+    "end": 74.36,
+    "id": "w136"
+  },
+  {
+    "text": "resultados",
+    "start": 74.51,
+    "end": 75.18,
+    "id": "w137"
+  },
+  {
+    "text": "estábilos",
+    "start": 75.18,
+    "end": 75.89,
+    "id": "w138"
+  },
+  {
+    "text": "para",
+    "start": 75.96,
+    "end": 76.22,
+    "id": "w139"
+  },
+  {
+    "text": "10,",
+    "start": 76.22,
+    "end": 76.86,
+    "id": "w140"
+  },
+  {
+    "text": "15",
+    "start": 76.86,
+    "end": 77.27,
+    "id": "w141"
+  },
+  {
+    "text": "años.",
+    "start": 77.34,
+    "end": 77.96,
+    "id": "w142"
+  },
+  {
+    "text": "Pues",
+    "start": 77.98,
+    "end": 78.34,
+    "id": "w143"
+  },
+  {
+    "text": "para",
+    "start": 78.34,
+    "end": 78.71,
+    "id": "w144"
+  },
+  {
+    "text": "mí,",
+    "start": 78.72,
+    "end": 79.1,
+    "id": "w145"
+  },
+  {
+    "text": "mi",
+    "start": 79.1,
+    "end": 79.29,
+    "id": "w146"
+  },
+  {
+    "text": "subspecialización",
+    "start": 79.29,
+    "end": 80.83,
+    "id": "w147"
+  },
+  {
+    "text": "es",
+    "start": 80.92,
+    "end": 81.08,
+    "id": "w148"
+  },
+  {
+    "text": "el",
+    "start": 81.12,
+    "end": 81.29,
+    "id": "w149"
+  },
+  {
+    "text": "remodelación",
+    "start": 81.29,
+    "end": 82.43,
+    "id": "w150"
+  },
+  {
+    "text": "de",
+    "start": 82.43,
+    "end": 82.62,
+    "id": "w151"
+  },
+  {
+    "text": "los",
+    "start": 82.62,
+    "end": 82.89,
+    "id": "w152"
+  },
+  {
+    "text": "mamas",
+    "start": 82.9,
+    "end": 83.37,
+    "id": "w153"
+  },
+  {
+    "text": "y",
+    "start": 83.37,
+    "end": 83.46,
+    "id": "w154"
+  },
+  {
+    "text": "el",
+    "start": 83.46,
+    "end": 83.47,
+    "id": "w155"
+  },
+  {
+    "text": "cuerpo.",
+    "start": 83.71,
+    "end": 84.58,
+    "id": "w156"
+  },
+  {
+    "text": "Podemos",
+    "start": 84.62,
+    "end": 85.04,
+    "id": "w157"
+  },
+  {
+    "text": "organizar",
+    "start": 85.04,
+    "end": 85.64,
+    "id": "w158"
+  },
+  {
+    "text": "una",
+    "start": 85.64,
+    "end": 85.83,
+    "id": "w159"
+  },
+  {
+    "text": "cita",
+    "start": 85.83,
+    "end": 86.08,
+    "id": "w160"
+  },
+  {
+    "text": "contigo",
+    "start": 86.08,
+    "end": 86.53,
+    "id": "w161"
+  },
+  {
+    "text": "si",
+    "start": 86.53,
+    "end": 86.66,
+    "id": "w162"
+  },
+  {
+    "text": "tú",
+    "start": 86.66,
+    "end": 86.79,
+    "id": "w163"
+  },
+  {
+    "text": "quieres",
+    "start": 86.79,
+    "end": 87.25,
+    "id": "w164"
+  },
+  {
+    "text": "en",
+    "start": 87.25,
+    "end": 87.38,
+    "id": "w165"
+  },
+  {
+    "text": "la",
+    "start": 87.38,
+    "end": 87.47,
+    "id": "w166"
+  },
+  {
+    "text": "clínica,",
+    "start": 87.56,
+    "end": 88.09,
+    "id": "w167"
+  },
+  {
+    "text": "soy",
+    "start": 88.09,
+    "end": 88.28,
+    "id": "w168"
+  },
+  {
+    "text": "aquí",
+    "start": 88.28,
+    "end": 88.54,
+    "id": "w169"
+  },
+  {
+    "text": "una",
+    "start": 88.54,
+    "end": 88.66,
+    "id": "w170"
+  },
+  {
+    "text": "semana",
+    "start": 88.73,
+    "end": 89.24,
+    "id": "w171"
+  },
+  {
+    "text": "en",
+    "start": 89.26,
+    "end": 89.42,
+    "id": "w172"
+  },
+  {
+    "text": "el",
+    "start": 89.42,
+    "end": 89.6,
+    "id": "w173"
+  },
+  {
+    "text": "OES,",
+    "start": 89.6,
+    "end": 90.05,
+    "id": "w174"
+  },
+  {
+    "text": "entonces",
+    "start": 90.27,
+    "end": 90.73,
+    "id": "w175"
+  },
+  {
+    "text": "podemos",
+    "start": 90.8,
+    "end": 91.43,
+    "id": "w176"
+  },
+  {
+    "text": "organizar",
+    "start": 91.43,
+    "end": 92.25,
+    "id": "w177"
+  },
+  {
+    "text": "todo",
+    "start": 92.25,
+    "end": 92.62,
+    "id": "w178"
+  },
+  {
+    "text": "si",
+    "start": 92.62,
+    "end": 92.8,
+    "id": "w179"
+  },
+  {
+    "text": "tú",
+    "start": 92.8,
+    "end": 92.98,
+    "id": "w180"
+  },
+  {
+    "text": "quieres",
+    "start": 92.98,
+    "end": 93.62,
+    "id": "w181"
+  },
+  {
+    "text": "un",
+    "start": 93.62,
+    "end": 93.8,
+    "id": "w182"
+  },
+  {
+    "text": "nuevo",
+    "start": 93.8,
+    "end": 94.26,
+    "id": "w183"
+  },
+  {
+    "text": "cuerpo",
+    "start": 94.26,
+    "end": 94.75,
+    "id": "w184"
+  },
+  {
+    "text": "para",
+    "start": 94.99,
+    "end": 95.18,
+    "id": "w185"
+  },
+  {
+    "text": "el",
+    "start": 95.18,
+    "end": 95.25,
+    "id": "w186"
+  },
+  {
+    "text": "nuevo",
+    "start": 95.42,
+    "end": 95.86,
+    "id": "w187"
+  },
+  {
+    "text": "año.",
+    "start": 95.94,
+    "end": 96.2,
+    "id": "w188"
+  }
+]
